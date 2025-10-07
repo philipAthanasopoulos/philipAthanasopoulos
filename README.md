@@ -9,7 +9,7 @@
   <a href="https://skillicons.dev">
       <h2 align = "center">What I usually use</h2>
       <div align = "center">
-        <img src="https://skillicons.dev/icons?i=idea,react,java,spring,python,docker,js,html,css,bootstrap,ruby,rails" />
+        <img src="https://skillicons.dev/icons?i=react,java,spring,python,docker,js,html,css,bootstrap,ruby,rails" />
       </div>
   </a>
 </p>
