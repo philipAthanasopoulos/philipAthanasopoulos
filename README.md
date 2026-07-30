@@ -7,7 +7,7 @@
 </div>
 <p align="center">
   <a href="https://skillicons.dev">
-      <h2 align = "center">What I usually use</h2>
+      <h2 align = "center">My stack</h2>
       <div align = "center">
         <img src="https://skillicons.dev/icons?i=react,java,spring,python,docker,js,html,css,bootstrap,ruby,rails" />
       </div>
